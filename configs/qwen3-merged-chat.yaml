@@ -1,0 +1,8 @@
+model_name_or_path: models/qwen3-30b-alert-analysis-merged
+template: qwen3            
+infer_backend: huggingface
+
+# 推理常用参数（可以按需调整）
+max_new_tokens: 256
+temperature: 0.7
+top_p: 0.9

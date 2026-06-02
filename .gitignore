@@ -1,0 +1,6 @@
+data/training_data.jsonl
+data/*.jsonl
+models/
+__pycache__/
+*.pyc
+.env
